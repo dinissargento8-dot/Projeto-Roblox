@@ -1,0 +1,63 @@
+{
+  "name": "Jogo_Atual",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "Jogo_Atual/src/shared"
+      }
+    },
+
+    "ServerScriptService": {
+      "$properties": {},
+      "Server": {
+        "$path": "Jogo_Atual/src/server"
+      }
+    },
+
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "Jogo_Atual/src/client"
+        }
+      }
+    },
+
+    "Workspace": {
+      "$properties": {
+        "FilteringEnabled": true
+      },
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Color": [0.38823, 0.37254, 0.38823],
+          "Locked": true,
+          "Position": [0, -10, 0],
+          "Size": [512, 20, 512]
+        }
+      }
+    },
+
+    "Lighting": {
+      "$properties": {
+        "Ambient": [8, 8, 12],
+        "OutdoorAmbient": [12, 10, 18],
+        "Brightness": 0.5,
+        "ClockTime": 0,
+        "GlobalShadows": true,
+        "Technology": "Future",
+        "FogEnd": 120,
+        "FogStart": 60,
+        "FogColor": [5, 5, 10]
+      }
+    },
+
+    "SoundService": {
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    }
+  }
+}
